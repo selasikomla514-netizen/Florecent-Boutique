@@ -1,0 +1,6 @@
+{
+  "name": "Florecent Boutique - Luxury Fashion Ghana",
+  "description": "Premier luxury boutique in Ghana offering sophisticated fashion collections for Women, Men, Boys, and Girls with lookbooks and seamless WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
