@@ -108,7 +108,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
       {/* Category Navigation Bar (Orange / Clean Grey) */}
       <div className="bg-[#F5F5F5] border-b border-stone-200 py-6">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <Reveal immediate duration={0.6} yOffset={14} className="text-center mb-5">
+          <Reveal immediate duration={0.26} yOffset={10} className="text-center mb-5">
             <h1 className="font-heading text-2xl sm:text-3xl font-bold uppercase tracking-[0.12em] text-[#111111]">
               {selectedDepartment === 'all'
                 ? 'Product Catalogue'
@@ -126,7 +126,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 setSelectedDepartment('all');
                 setSelectedCategory('all');
               }}
-              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-all duration-250 active:scale-[0.97] ${
+              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform ${
                 selectedDepartment === 'all'
                   ? 'bg-[#FF7900] text-white'
                   : 'bg-white text-[#111111] hover:bg-stone-200 border border-stone-200'
@@ -139,7 +139,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 setSelectedDepartment('women');
                 setSelectedCategory('all');
               }}
-              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-all duration-250 active:scale-[0.97] ${
+              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform ${
                 selectedDepartment === 'women'
                   ? 'bg-[#FF7900] text-white'
                   : 'bg-white text-[#111111] hover:bg-stone-200 border border-stone-200'
@@ -152,7 +152,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 setSelectedDepartment('men');
                 setSelectedCategory('all');
               }}
-              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-all duration-250 active:scale-[0.97] ${
+              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform ${
                 selectedDepartment === 'men'
                   ? 'bg-[#FF7900] text-white'
                   : 'bg-white text-[#111111] hover:bg-stone-200 border border-stone-200'
@@ -165,7 +165,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 setSelectedDepartment('boys');
                 setSelectedCategory('all');
               }}
-              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-all duration-250 active:scale-[0.97] ${
+              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform ${
                 selectedDepartment === 'boys'
                   ? 'bg-[#FF7900] text-white'
                   : 'bg-white text-[#111111] hover:bg-stone-200 border border-stone-200'
@@ -178,7 +178,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 setSelectedDepartment('girls');
                 setSelectedCategory('all');
               }}
-              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-all duration-250 active:scale-[0.97] ${
+              className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] rounded-xs transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform ${
                 selectedDepartment === 'girls'
                   ? 'bg-[#FF7900] text-white'
                   : 'bg-white text-[#111111] hover:bg-stone-200 border border-stone-200'
@@ -195,7 +195,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 <button
                   key={cat.id}
                   onClick={() => setSelectedCategory(cat.id)}
-                  className={`px-3 py-1 text-xs font-medium rounded-xs transition-all duration-250 active:scale-[0.97] ${
+                  className={`px-3 py-1 text-xs font-medium rounded-xs transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform ${
                     selectedCategory === cat.id
                       ? 'bg-[#111111] text-white'
                       : 'bg-white text-[#777777] hover:text-[#111111] border border-stone-200'
@@ -234,7 +234,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search products..."
-                className="w-full text-xs p-2 pr-7 border border-stone-200 rounded-xs focus:outline-none focus:border-[#FF7900] transition-colors duration-250"
+                className="w-full text-xs p-2 pr-7 border border-stone-200 rounded-xs focus:outline-none focus:border-[#FF7900] transition-colors duration-200"
               />
               <Search className="w-3.5 h-3.5 text-stone-400 absolute right-2 top-2.5" />
             </div>
@@ -243,7 +243,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as 'featured' | 'newest' | 'price-low' | 'price-high')}
-              className="text-xs p-2 border border-stone-200 rounded-xs bg-white text-[#111111] font-medium focus:outline-none focus:border-[#FF7900] transition-colors duration-250"
+              className="text-xs p-2 border border-stone-200 rounded-xs bg-white text-[#111111] font-medium focus:outline-none focus:border-[#FF7900] transition-colors duration-200"
             >
               <option value="featured">Featured</option>
               <option value="newest">Newest</option>
@@ -255,14 +255,14 @@ export const ShopPage: React.FC<ShopPageProps> = ({
 
         {/* Product Grid */}
         {filteredProducts.length === 0 ? (
-          <Reveal immediate duration={0.5} className="py-16 text-center bg-[#F5F5F5] rounded-xs p-6">
+          <Reveal immediate duration={0.25} className="py-16 text-center bg-[#F5F5F5] rounded-xs p-6">
             <p className="text-base font-semibold text-[#111111]">No products found</p>
             <p className="text-xs text-[#777777] mt-1 mb-4">
               Try searching for another style or browse our full catalogue.
             </p>
             <button
               onClick={resetFilters}
-              className="bg-[#111111] hover:bg-black text-white text-xs font-semibold uppercase tracking-wider px-6 py-2.5 rounded-xs transition-all duration-250 active:scale-[0.98]"
+              className="bg-[#111111] hover:bg-black text-white text-xs font-semibold uppercase tracking-wider px-6 py-2.5 rounded-xs transition-[transform,background-color] duration-250 ease-out hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform"
             >
               Reset Filters
             </button>
@@ -273,7 +273,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
               <StaggerItem
                 key={`${selectedDepartment}-${selectedCategory}-${sortBy}-${product.id}`}
                 index={index % 4}
-                staggerStep={0.08}
+                staggerStep={0.035}
                 immediate={index < 4}
                 className="h-full"
               >

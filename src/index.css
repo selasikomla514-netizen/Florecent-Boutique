@@ -3,7 +3,7 @@
 @layer base {
   :root {
     --font-sans: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-heading: "Cardo", "Belleza", Georgia, serif;
+    --font-heading: "Cardo", Georgia, serif;
     --primary-orange: #FF7900;
     --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
     --ease-smooth: cubic-bezier(0.215, 0.61, 0.355, 1);
@@ -73,7 +73,7 @@ body {
   background: #FF7900;
 }
 
-/* Premium Motion Primitives */
+/* Fast GPU-only Motion Primitives (transform & opacity only, 0.2s-0.28s) */
 @keyframes fadeInBackdrop {
   from {
     opacity: 0;
@@ -86,7 +86,7 @@ body {
 @keyframes modalEnter {
   from {
     opacity: 0;
-    transform: translateY(14px) scale(0.985);
+    transform: translateY(10px) scale(0.985);
   }
   to {
     opacity: 1;
@@ -104,15 +104,15 @@ body {
 }
 
 .animate-fade-in {
-  animation: fadeInBackdrop 260ms var(--ease-premium) forwards;
+  animation: fadeInBackdrop 200ms var(--ease-premium) forwards;
 }
 
 .animate-modal-enter {
-  animation: modalEnter 340ms var(--ease-premium) forwards;
+  animation: modalEnter 250ms var(--ease-premium) forwards;
 }
 
 .animate-drawer-slide {
-  animation: drawerSlideRight 360ms var(--ease-premium) forwards;
+  animation: drawerSlideRight 260ms var(--ease-premium) forwards;
 }
 
 /* Interactive Link Underline Indicator */
@@ -130,7 +130,7 @@ body {
   background-color: currentColor;
   transform: scaleX(0);
   transform-origin: left center;
-  transition: transform 280ms var(--ease-premium);
+  transition: transform 220ms var(--ease-premium);
 }
 
 .nav-link-indicator:hover::after,

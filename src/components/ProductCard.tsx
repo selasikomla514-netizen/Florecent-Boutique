@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { MessageCircle, Eye } from 'lucide-react';
 import { Product } from '../types';
 import { formatGHS, generateProductCardWhatsAppUrl } from '../utils/whatsapp';
+import { getImageDimensions } from '../data/imageDimensions';
+import { prefetchModal } from '../utils/prefetch';
 
 interface ProductCardProps {
   product: Product;
@@ -16,6 +18,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
 }) => {
   const [imageError, setImageError] = useState(false);
   const mainImage = product.images[0];
+  const { width, height } = getImageDimensions(mainImage);
 
   const quickWhatsAppUrl = generateProductCardWhatsAppUrl(
     product,
@@ -23,21 +26,29 @@ export const ProductCard: React.FC<ProductCardProps> = ({
   );
 
   return (
-    <div className="flex flex-col h-full bg-white border border-stone-200 rounded-sm overflow-hidden hover:border-[#FF7900] hover:-translate-y-1 hover:shadow-[0_12px_28px_-10px_rgba(17,17,17,0.14)] transition-all duration-[420ms] ease-[cubic-bezier(0.22,1,0.36,1)] group">
+    <div className="flex flex-col h-full bg-white border border-stone-200 rounded-sm overflow-hidden shadow-xs hover:border-[#FF7900] hover:-translate-y-1 active:-translate-y-0.5 transition-[transform,border-color] duration-250 ease-out group">
       {/* Product Image */}
       <div
         onClick={() => onQuickView(product)}
+        onMouseEnter={() => prefetchModal('product')}
+        onTouchStart={() => prefetchModal('product')}
         className="relative aspect-[3/4] w-full bg-[#F5F5F5] overflow-hidden cursor-pointer"
       >
         {!imageError && mainImage ? (
-          <img
-            src={mainImage}
-            alt={product.name}
-            onError={() => setImageError(true)}
-            referrerPolicy="no-referrer"
-            className="w-full h-full object-cover object-center group-hover:scale-[1.05] transition-transform duration-[520ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform"
-            loading="lazy"
-          />
+          <>
+            <img
+              src={mainImage}
+              alt={product.name}
+              width={width}
+              height={height}
+              onError={() => setImageError(true)}
+              referrerPolicy="no-referrer"
+              className="w-full h-full object-cover object-center group-hover:scale-105 group-active:scale-105 transition-transform duration-300 ease-out will-change-transform"
+              loading="lazy"
+              decoding="async"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-opacity duration-250 ease-out" />
+          </>
         ) : (
           <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center text-stone-400">
             <span className="text-xs uppercase font-medium">{product.name}</span>
@@ -46,7 +57,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
 
         {/* New Arrival or Sale Tag */}
         {product.isNewArrival && (
-          <span className="absolute top-2 left-2 bg-[#FF7900] text-white text-[10px] font-semibold uppercase tracking-[0.08em] px-2 py-0.5 rounded-xs transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-0.5">
+          <span className="absolute top-2 left-2 bg-[#FF7900] text-white text-[10px] font-semibold uppercase tracking-[0.08em] px-2 py-0.5 rounded-xs transition-transform duration-250 ease-out group-hover:translate-x-0.5 group-active:translate-x-0.5">
             New
           </span>
         )}
@@ -60,7 +71,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           </span>
           <h3
             onClick={() => onQuickView(product)}
-            className="font-sans font-medium text-[13.5px] leading-snug text-[#111111] hover:text-[#FF7900] transition-colors duration-250 mt-1 cursor-pointer line-clamp-2 min-h-[2.4rem]"
+            className="font-sans font-medium text-[13.5px] leading-snug text-[#111111] hover:text-[#FF7900] transition-colors duration-200 mt-1 cursor-pointer line-clamp-2 min-h-[2.4rem]"
             title={product.name}
           >
             {product.name}
@@ -81,7 +92,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         <div className="grid grid-cols-2 gap-2 pt-2 border-t border-stone-100">
           <button
             onClick={() => onQuickView(product)}
-            className="w-full bg-[#111111] hover:bg-stone-800 text-white text-[11px] font-medium py-2 px-2 rounded-xs flex items-center justify-center gap-1 transition-all duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.98] uppercase tracking-[0.08em]"
+            onMouseEnter={() => prefetchModal('product')}
+            onTouchStart={() => prefetchModal('product')}
+            className="w-full bg-[#111111] hover:bg-stone-800 text-white text-[11px] font-medium py-2 px-2 rounded-xs flex items-center justify-center gap-1 transition-[transform,background-color] duration-250 ease-out hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform uppercase tracking-[0.08em]"
           >
             <Eye className="w-3 h-3" />
             <span>Details</span>
@@ -91,7 +104,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             href={quickWhatsAppUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full bg-[#FF7900] hover:bg-[#E66D00] text-white text-[11px] font-medium py-2 px-2 rounded-xs flex items-center justify-center gap-1 transition-all duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.98] uppercase tracking-[0.08em]"
+            className="w-full bg-[#FF7900] hover:bg-[#E66D00] text-white text-[11px] font-medium py-2 px-2 rounded-xs flex items-center justify-center gap-1 transition-[transform,background-color] duration-250 ease-out hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform uppercase tracking-[0.08em]"
           >
             <MessageCircle className="w-3 h-3 fill-current" />
             <span>WhatsApp</span>

@@ -18,7 +18,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ whatsappNumb
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center gap-2 bg-[#FF7900] hover:bg-[#E66D00] text-white px-4 py-3 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+        className="flex items-center gap-2 bg-[#FF7900] hover:bg-[#E66D00] text-white px-4 py-3 rounded-full shadow-lg hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] transition-[transform,background-color] duration-250 ease-out will-change-transform"
         aria-label="Order on WhatsApp"
         title="Chat & Order on WhatsApp"
       >

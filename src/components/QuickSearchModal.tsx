@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { X, Search } from 'lucide-react';
 import { Product } from '../types';
 import { formatGHS } from '../utils/whatsapp';
+import { getImageDimensions } from '../data/imageDimensions';
 
 interface QuickSearchModalProps {
   isOpen: boolean;
@@ -108,17 +109,27 @@ export const QuickSearchModal: React.FC<QuickSearchModalProps> = ({
                 </button>
               </div>
 
-              {filteredProducts.map((p) => (
+              {filteredProducts.map((p) => {
+                const { width, height } = getImageDimensions(p.images[0]);
+                return (
                 <div
                   key={p.id}
                   onClick={() => {
                     onSelectProduct(p);
                     onClose();
                   }}
-                  className="flex items-center justify-between p-2.5 hover:bg-[#F5F5F5] rounded-xs cursor-pointer transition-colors"
+                  className="flex items-center justify-between p-2.5 hover:bg-[#F5F5F5] rounded-xs cursor-pointer transition-colors duration-200"
                 >
                   <div className="flex items-center gap-3">
-                    <img src={p.images[0]} alt={p.name} className="w-10 h-12 object-cover rounded-xs" />
+                    <img
+                      src={p.images[0]}
+                      alt={p.name}
+                      width={width}
+                      height={height}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-10 h-12 object-cover rounded-xs"
+                    />
                     <div>
                       <span className="text-[10px] text-[#FF7900] uppercase font-semibold block">
                         {p.department} · {p.categoryLabel}
@@ -128,7 +139,8 @@ export const QuickSearchModal: React.FC<QuickSearchModalProps> = ({
                   </div>
                   <span className="text-xs font-bold text-[#111111]">{formatGHS(p.price)}</span>
                 </div>
-              ))}
+                );
+              })}
             </div>
           )}
         </div>

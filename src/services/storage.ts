@@ -47,6 +47,29 @@ const DELETED_PRODUCT_NAMES = new Set([
   'Ballerina Pearl-Strap Patent Leather Mary Janes',
 ]);
 
+const LEGACY_SRC_IMAGE_MAP: Record<string, string> = {
+  '/src/assets/images/dept_women_collection_1794388902457.jpg': '/images/dept-women-collection.webp',
+  '/src/assets/images/hero_fashion_campaign_1794388902856.jpg': '/images/dept-women-collection.webp',
+  '/src/assets/images/dept_men_collection_1794388903880.jpg': '/images/dept-men-collection.webp',
+  '/src/assets/images/dept_kids_collection_1794388903939.jpg': '/images/dept-boys-collection.webp',
+  '/src/assets/images/dept_girls_collection_1795234996159.jpg': '/images/dept-girls-collection.webp',
+  '/src/assets/images/regenerated_image_1795263328186.jpg': '/images/women-shoes-showcase.webp',
+  '/src/assets/images/lookbook_couture_showcase_1794388904907.jpg': '/images/women-bags-showcase.webp',
+};
+
+function normalizeImages(images: string[], fallbackImages?: string[]): string[] {
+  const mapped = images.map((src) => LEGACY_SRC_IMAGE_MAP[src] || src);
+  const hasStaleAsset = mapped.some(
+    (src) => src.startsWith('/assets/aistudio/') || src.startsWith('/src/assets/images/')
+  );
+  if (hasStaleAsset && fallbackImages && fallbackImages.length > 0) {
+    return fallbackImages;
+  }
+  return mapped.filter(
+    (src) => !src.startsWith('/assets/aistudio/') && !src.startsWith('/src/assets/images/')
+  );
+}
+
 export const StorageService = {
   getSettings(): BoutiqueSettings {
     try {
@@ -73,15 +96,27 @@ export const StorageService = {
         const parsed: Product[] = JSON.parse(data);
         const deleteMigrationKey = 'florecent_delete_4_kids_v19';
         const menMigrationKey = 'florecent_reorganize_kids_v18';
-        if (!localStorage.getItem(deleteMigrationKey) || !localStorage.getItem(menMigrationKey)) {
+        const webpMigrationKey = 'florecent_webp_images_v20';
+        if (
+          !localStorage.getItem(deleteMigrationKey) ||
+          !localStorage.getItem(menMigrationKey) ||
+          !localStorage.getItem(webpMigrationKey)
+        ) {
           const initialById = new Map(INITIAL_PRODUCTS.map((p) => [p.id, p]));
           const filtered = parsed
             .filter((p) => !DELETED_PRODUCT_IDS.has(p.id) && !DELETED_PRODUCT_NAMES.has(p.name))
             .map((p) => {
               const seed = initialById.get(p.id);
-              if (!seed) return p;
+              if (!seed) {
+                const normalized = normalizeImages(p.images);
+                return {
+                  ...p,
+                  images: normalized.length > 0 ? normalized : ['/images/dept-women-collection.webp'],
+                };
+              }
               return {
                 ...p,
+                images: seed.images,
                 category: seed.category,
                 categoryLabel: seed.categoryLabel,
                 categories: seed.categories,
@@ -94,6 +129,7 @@ export const StorageService = {
           localStorage.setItem(STORAGE_KEYS.PRODUCTS, JSON.stringify(merged));
           localStorage.setItem(deleteMigrationKey, 'true');
           localStorage.setItem(menMigrationKey, 'true');
+          localStorage.setItem(webpMigrationKey, 'true');
           return merged;
         }
         return parsed.filter(
@@ -141,12 +177,23 @@ export const StorageService = {
     try {
       const data = localStorage.getItem(STORAGE_KEYS.CART);
       if (data) {
+        const initialById = new Map(INITIAL_PRODUCTS.map((p) => [p.id, p]));
         const parsed: CartItem[] = JSON.parse(data);
-        return parsed.filter(
-          (item) =>
-            !DELETED_PRODUCT_IDS.has(item.product.id) &&
-            !DELETED_PRODUCT_NAMES.has(item.product.name)
-        );
+        return parsed
+          .filter(
+            (item) =>
+              !DELETED_PRODUCT_IDS.has(item.product.id) &&
+              !DELETED_PRODUCT_NAMES.has(item.product.name)
+          )
+          .map((item) => {
+            const seed = initialById.get(item.product.id);
+            const normalized = normalizeImages(item.product.images, seed?.images);
+            if (normalized.length === 0) return item;
+            return {
+              ...item,
+              product: { ...item.product, images: normalized },
+            };
+          });
       }
     } catch (e) {
       console.warn('Failed to load cart', e);
@@ -190,7 +237,7 @@ export const StorageService = {
   },
 
   markEnquiryReviewed(id: string): void {
-    const list = this.getEnquiries().map(item =>
+    const list = this.getEnquiries().map((item) =>
       item.id === id ? { ...item, status: 'reviewed' as const } : item
     );
     try {
@@ -212,7 +259,7 @@ export const StorageService = {
 
   addSubscriber(email: string): boolean {
     const list = this.getSubscribers();
-    const exists = list.some(item => item.email.toLowerCase() === email.toLowerCase());
+    const exists = list.some((item) => item.email.toLowerCase() === email.toLowerCase());
     if (exists) return false;
     list.unshift({ email, subscribedAt: new Date().toISOString() });
     try {

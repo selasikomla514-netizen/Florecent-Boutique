@@ -3,28 +3,79 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { BoutiqueSettings, CartItem, CustomerEnquiry, Department, NewsletterSubscriber, Product, Testimonial } from './types';
 import { StorageService } from './services/storage';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
-import { ProductDetailModal } from './components/ProductDetailModal';
-import { CartDrawer } from './components/CartDrawer';
-import { QuickSearchModal } from './components/QuickSearchModal';
-import { AdminModal } from './components/AdminModal';
 import { HomePage } from './pages/HomePage';
-import { ShopPage } from './pages/ShopPage';
-import { AboutPage } from './pages/AboutPage';
-import { ContactPage } from './pages/ContactPage';
+import {
+  loadAboutPage,
+  loadAdminModal,
+  loadCartDrawer,
+  loadContactPage,
+  loadProductDetailModal,
+  loadQuickSearchModal,
+  loadShopPage,
+} from './utils/prefetch';
+
+const ShopPage = lazy(loadShopPage);
+const AboutPage = lazy(loadAboutPage);
+const ContactPage = lazy(loadContactPage);
+const ProductDetailModal = lazy(loadProductDetailModal);
+const CartDrawer = lazy(loadCartDrawer);
+const QuickSearchModal = lazy(loadQuickSearchModal);
+const AdminModal = lazy(loadAdminModal);
+
+function resolvePageFromPath(pathname: string): string {
+  const clean = pathname.replace(/\/+$/, '').toLowerCase();
+  if (clean === '/about') return 'about';
+  if (clean === '/contact') return 'contact';
+  if (clean === '/shop' || clean === '/menu' || clean === '/gallery') return 'shop';
+  return 'home';
+}
+
+function getPathForPage(page: string): string {
+  if (page === 'about') return '/about';
+  if (page === 'contact') return '/contact';
+  if (page === 'shop') return '/shop';
+  return '/';
+}
+
+const PageLoader: React.FC = () => (
+  <div className="min-h-[60vh] flex items-center justify-center bg-white">
+    <div className="w-7 h-7 border-2 border-stone-200 border-t-[#FF7900] rounded-full animate-spin" aria-label="Loading" />
+  </div>
+);
 
 export default function App() {
-  // Navigation & Filter State
-  const [activePage, setActivePage] = useState<string>('home');
+  // Navigation & Filter State synced with browser path
+  const [activePage, setActivePageState] = useState<string>(() =>
+    typeof window !== 'undefined' ? resolvePageFromPath(window.location.pathname) : 'home'
+  );
   const [selectedDepartment, setSelectedDepartment] = useState<Department | 'all'>('all');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [shopSearchQuery, setShopSearchQuery] = useState<string>('');
+
+  const setActivePage = (page: string) => {
+    setActivePageState(page);
+    if (typeof window !== 'undefined') {
+      const targetPath = getPathForPage(page);
+      if (window.location.pathname !== targetPath) {
+        window.history.pushState({ page }, '', targetPath);
+      }
+    }
+  };
+
+  useEffect(() => {
+    const onPopState = () => {
+      setActivePageState(resolvePageFromPath(window.location.pathname));
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   // Storage / Model State
   const [settings, setSettings] = useState<BoutiqueSettings>(() => StorageService.getSettings());
@@ -148,10 +199,10 @@ export default function App() {
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={activePage}
-            initial={{ opacity: 0, y: 10 }}
+            initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -6 }}
-            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+            exit={{ opacity: 0, y: -4 }}
+            transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
           >
             {activePage === 'home' && (
               <HomePage
@@ -165,30 +216,34 @@ export default function App() {
               />
             )}
 
-            {activePage === 'shop' && (
-              <ShopPage
-                products={products}
-                selectedDepartment={selectedDepartment}
-                setSelectedDepartment={setSelectedDepartment}
-                selectedCategory={selectedCategory}
-                setSelectedCategory={setSelectedCategory}
-                whatsappNumber={settings.whatsappNumber}
-                onQuickView={(p) => setActiveProductModal(p)}
-                initialSearchQuery={shopSearchQuery}
-              />
-            )}
+            {activePage !== 'home' && (
+              <Suspense fallback={<PageLoader />}>
+                {activePage === 'shop' && (
+                  <ShopPage
+                    products={products}
+                    selectedDepartment={selectedDepartment}
+                    setSelectedDepartment={setSelectedDepartment}
+                    selectedCategory={selectedCategory}
+                    setSelectedCategory={setSelectedCategory}
+                    whatsappNumber={settings.whatsappNumber}
+                    onQuickView={(p) => setActiveProductModal(p)}
+                    initialSearchQuery={shopSearchQuery}
+                  />
+                )}
 
-            {activePage === 'about' && (
-              <AboutPage
-                settings={settings}
-                setActivePage={setActivePage}
-              />
-            )}
+                {activePage === 'about' && (
+                  <AboutPage
+                    settings={settings}
+                    setActivePage={setActivePage}
+                  />
+                )}
 
-            {activePage === 'contact' && (
-              <ContactPage
-                settings={settings}
-              />
+                {activePage === 'contact' && (
+                  <ContactPage
+                    settings={settings}
+                  />
+                )}
+              </Suspense>
             )}
           </motion.div>
         </AnimatePresence>
@@ -201,7 +256,6 @@ export default function App() {
         setSelectedDepartment={setSelectedDepartment}
         setSelectedCategory={setSelectedCategory}
         openAdminModal={() => {
-          // Refresh enquiries & subscribers
           setEnquiries(StorageService.getEnquiries());
           setSubscribers(StorageService.getSubscribers());
           setIsAdminOpen(true);
@@ -211,52 +265,65 @@ export default function App() {
       {/* Floating WhatsApp Quick Ordering Concierge */}
       <FloatingWhatsApp whatsappNumber={settings.whatsappNumber} />
 
-      {/* Slide-over Order Basket */}
-      <CartDrawer
-        isOpen={isCartOpen}
-        onClose={() => setIsCartOpen(false)}
-        items={cartItems}
-        onUpdateQuantity={handleUpdateQuantity}
-        onRemoveItem={handleRemoveCartItem}
-        onClearCart={handleClearCart}
-        whatsappNumber={settings.whatsappNumber}
-      />
+      {/* Lazy-Loaded Overlays (only mount/fetch when opened) */}
+      {isCartOpen && (
+        <Suspense fallback={null}>
+          <CartDrawer
+            isOpen={isCartOpen}
+            onClose={() => setIsCartOpen(false)}
+            items={cartItems}
+            onUpdateQuantity={handleUpdateQuantity}
+            onRemoveItem={handleRemoveCartItem}
+            onClearCart={handleClearCart}
+            whatsappNumber={settings.whatsappNumber}
+          />
+        </Suspense>
+      )}
 
-      {/* Quick Search Modal */}
-      <QuickSearchModal
-        isOpen={isSearchOpen}
-        onClose={() => setIsSearchOpen(false)}
-        products={products}
-        onSelectProduct={(p) => setActiveProductModal(p)}
-        onNavigateToCatalog={(query) => {
-          setShopSearchQuery(query);
-          setActivePage('shop');
-        }}
-      />
+      {isSearchOpen && (
+        <Suspense fallback={null}>
+          <QuickSearchModal
+            isOpen={isSearchOpen}
+            onClose={() => setIsSearchOpen(false)}
+            products={products}
+            onSelectProduct={(p) => setActiveProductModal(p)}
+            onNavigateToCatalog={(query) => {
+              setShopSearchQuery(query);
+              setActivePage('shop');
+            }}
+          />
+        </Suspense>
+      )}
 
-      {/* Product Detail & Contiguous Purchase Modal */}
-      <ProductDetailModal
-        product={activeProductModal}
-        onClose={() => setActiveProductModal(null)}
-        onAddToCart={handleAddToCart}
-        whatsappNumber={settings.whatsappNumber}
-        allProducts={products}
-        onSelectProduct={(p) => setActiveProductModal(p)}
-      />
+      {activeProductModal && (
+        <Suspense fallback={null}>
+          <ProductDetailModal
+            product={activeProductModal}
+            onClose={() => setActiveProductModal(null)}
+            onAddToCart={handleAddToCart}
+            whatsappNumber={settings.whatsappNumber}
+            allProducts={products}
+            onSelectProduct={(p) => setActiveProductModal(p)}
+          />
+        </Suspense>
+      )}
 
-      {/* Boutique Owner CMS & Administration Modal */}
-      <AdminModal
-        isOpen={isAdminOpen}
-        onClose={() => setIsAdminOpen(false)}
-        settings={settings}
-        onSaveSettings={handleSaveSettings}
-        products={products}
-        onSaveProducts={handleSaveProducts}
-        enquiries={enquiries}
-        onMarkEnquiryReviewed={handleMarkEnquiryReviewed}
-        subscribers={subscribers}
-        onResetData={handleResetData}
-      />
+      {isAdminOpen && (
+        <Suspense fallback={null}>
+          <AdminModal
+            isOpen={isAdminOpen}
+            onClose={() => setIsAdminOpen(false)}
+            settings={settings}
+            onSaveSettings={handleSaveSettings}
+            products={products}
+            onSaveProducts={handleSaveProducts}
+            enquiries={enquiries}
+            onMarkEnquiryReviewed={handleMarkEnquiryReviewed}
+            subscribers={subscribers}
+            onResetData={handleResetData}
+          />
+        </Suspense>
+      )}
     </div>
     </MotionConfig>
   );

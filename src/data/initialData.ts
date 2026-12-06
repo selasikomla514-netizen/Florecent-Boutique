@@ -31,7 +31,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Corporate & Two-Piece Sets',
     price: 320,
     originalPrice: 380,
-    images: ['/assets/aistudio/download__25__3fea89e9.jpg'],
+    images: ['/images/download-25-3fea89e9.webp'],
     description: 'Sharp sleeveless tailored waistcoat and matching straight-cut trousers accented with polished gold buttons. Ideal for corporate offices, presentations, and smart occasions.',
     details: [
       'Structured sleeveless vest with three gold buttons',
@@ -61,7 +61,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Corporate & Two-Piece Sets',
     price: 380,
     originalPrice: 450,
-    images: ['/assets/aistudio/download__24__a6c65ea2.jpg'],
+    images: ['/images/download-24-a6c65ea2.webp'],
     description: 'Classic double-breasted blazer paired with slim-tailored trousers. Features crisp notched lapels, flap pockets, and a flattering structured silhouette for executive confidence.',
     details: [
       'Double-breasted blazer with notched lapels',
@@ -89,7 +89,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Corporate & Two-Piece Sets',
     price: 400,
     originalPrice: 470,
-    images: ['/assets/aistudio/download__23__c264a67f.jpg'],
+    images: ['/images/download-23-c264a67f.webp'],
     description: 'Statement double-breasted two-piece suit with matching waist tie belt, gold-tone buttons, and wide-leg trousers. Designed to command attention at formal and corporate events.',
     details: [
       'Detachable matching fabric waist belt',
@@ -117,7 +117,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Trousers & Casual Chic',
     price: 160,
     originalPrice: 200,
-    images: ['/assets/aistudio/download__21__eee47707.jpg'],
+    images: ['/images/download-21-eee47707.webp'],
     description: 'Flattering high-waisted wide-leg palazzo trousers featuring front pintuck seams and a decorative statement waist belt. Pairs effortlessly with fitted tops or blouses.',
     details: [
       'High-rise elongated silhouette',
@@ -145,7 +145,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Maxi Dresses & Boubous',
     price: 240,
     originalPrice: 290,
-    images: ['/assets/aistudio/download__19__06f38385.jpg'],
+    images: ['/images/download-19-06f38385.webp'],
     description: 'Vibrant hand-dyed flowing boubou kaftan featuring intricate geometric neckline embroidery and a matching head wrap scarf. Effortlessly regal for celebrations and weekend gatherings.',
     details: [
       'Includes matching scarf / head wrap',
@@ -173,7 +173,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Modest Wear & Abayas',
     price: 220,
     originalPrice: 270,
-    images: ['/assets/aistudio/capacitated_hijab_available_send_a_message_to_this_number_and_order_URS_0807037742_ce430f9d.jpg'],
+    images: ['/images/capacitated-hijab-available-send-a-message-to-th.webp'],
     description: 'Graceful full-length patterned modest abaya designed with a built-in draped hood and delicate pearl-accented tassel neckline tie. Lightweight and breathable for all-day comfort.',
     details: [
       'Attached draped hood design',
@@ -203,7 +203,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Modest Wear & Abayas',
     price: 350,
     originalPrice: 420,
-    images: ['/assets/aistudio/download__18__5305db59.jpg'],
+    images: ['/images/download-18-5305db59.webp'],
     description: 'Elegant flowing abaya showcased by ornate beaded chevron embroidery across the back yoke finished with a swinging statement tassel and matching hijab.',
     details: [
       'Hand-beaded chevron back yoke',
@@ -230,7 +230,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Casual & Lounge Sets',
     price: 180,
     originalPrice: 220,
-    images: ['/assets/aistudio/Instagram_aa4c09e9.jpg'],
+    images: ['/images/instagram-aa4c09e9.webp'],
     description: 'Relaxed three-piece athleisure ensemble featuring a soft crewneck tee, matching wide-leg lounge trousers, and coordinated baseball cap for effortless off-duty chic.',
     details: [
       'Three-piece set: Tee, Wide-Leg Pants & Matching Cap',
@@ -259,7 +259,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bodycon & Midi Sets',
     price: 140,
     originalPrice: 180,
-    images: ['/assets/aistudio/download__16__59357037.jpg'],
+    images: ['/images/download-16-59357037.webp'],
     description: 'Sculpting sleeveless mock-neck crop top and matching high-waisted bodycon midi skirt accented with double gold-and-black Greek-key patterned waistbands.',
     details: [
       'High-stretch ribbed knit fabric',
@@ -289,7 +289,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Maxi Dresses & Boubous',
     price: 160,
     originalPrice: 200,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.39_AM__1__745d4794.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-39-am-1-745d4.webp'],
     description: 'Flowing black and vibrant hot-pink tie-dye maxi boubou adorned with delicate pearl neckline beading and a matching tie-dye scarf.',
     details: [
       'Includes matching tie-dye head scarf',
@@ -315,7 +315,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Floral & Midi Dresses',
     price: 180,
     originalPrice: 220,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.39_AM_7bc90ad2.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-39-am-7bc90ad.webp'],
     description: 'Feminine midi sundress featuring a stretchy smocked bodice, flutter ruffle shoulder straps, self-tie waist belt, and vibrant botanical floral print.',
     details: [
       'Elasticated smocked bodice for a flattering fit',
@@ -342,7 +342,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Maxi Dresses & Boubous',
     price: 260,
     originalPrice: 320,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.40_AM__1__83a3c952.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-40-am-1-83a3c.webp'],
     description: 'Full-length tailored long-sleeve maxi dress in a striking turquoise, emerald, and coral painterly abstract print with a pearl-button placket down the front.',
     details: [
       'Full front button-down closure with faux-pearl buttons',
@@ -368,7 +368,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Evening & Maxi Gowns',
     price: 300,
     originalPrice: 360,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.40_AM_8d36d594.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-40-am-8d36d59.webp'],
     description: 'Sculpting long-sleeve evening gown featuring a gathered O-ring waist centerpiece with flowing front cascading pleats for a sleek hourglass silhouette.',
     details: [
       'Statement gathered O-ring waist drape detail',
@@ -396,7 +396,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Resort & Two-Piece Sets',
     price: 140,
     originalPrice: 180,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.41_AM_4e48eaee.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-41-am-4e48eae.webp'],
     description: 'Breezy resort-ready two-piece co-ord featuring a collared short-sleeve button-up shirt and elasticated waist shorts accented with vibrant tropical floral embroidery.',
     details: [
       'Two-piece co-ord: embroidered collared shirt & matching shorts',
@@ -424,7 +424,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Block Heels & Mules',
     price: 210,
     originalPrice: 260,
-    images: ['/assets/aistudio/download__9__24c8cbaf.jpg'],
+    images: ['/images/download-9-24c8cbaf.webp'],
     description: 'Modern square-toe slip-on mules crafted with a plush braided strap and sturdy mid-height block heel for effortless day-to-night elegance.',
     details: [
       'Cushioned braided faux-leather upper strap',
@@ -451,7 +451,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Block Heels & Mules',
     price: 195,
     originalPrice: 240,
-    images: ['/assets/aistudio/download__8__a9f95e16.jpg'],
+    images: ['/images/download-8-a9f95e16.webp'],
     description: 'Sleek minimalist open-toe mules featuring a smooth wide foot strap, cushioned footbed, and architectural square block heel.',
     details: [
       'Clean wide-band slip-on upper',
@@ -479,7 +479,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Block Heels & Mules',
     price: 260,
     originalPrice: 320,
-    images: ['/assets/aistudio/download__7__5153e48b.jpg'],
+    images: ['/images/download-7-5153e48b.webp'],
     description: 'Refined leather slip-on mules accented with polished gold-tone horsebit hardware across the vamp and a stable low-to-mid block heel.',
     details: [
       'Polished gold horsebit hardware detail',
@@ -507,7 +507,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Kitten & Party Heels',
     price: 240,
     originalPrice: 290,
-    images: ['/assets/aistudio/download__6__5d1c6bdb.jpg'],
+    images: ['/images/download-6-5d1c6bdb.webp'],
     description: 'Elegant pointed-toe satin-finish kitten heel mules highlighted by a sculptural gold buckle motif and sleek metallic-accented heel.',
     details: [
       'Sculpted gold-tone D-ring vamp buckle',
@@ -536,7 +536,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Flat Sandals & Slides',
     price: 150,
     originalPrice: 190,
-    images: ['/assets/aistudio/download__5__58a024aa.jpg'],
+    images: ['/images/download-5-58a024aa.webp'],
     description: 'Chic square-toe flat slides topped with bold oversized gold-link chain hardware for everyday luxury and effortless warm-weather styling.',
     details: [
       'Oversized polished gold-tone chain link embellishment',
@@ -567,7 +567,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Flat Sandals & Slides',
     price: 120,
     originalPrice: 150,
-    images: ['/assets/aistudio/download__4__c19f9f9b.jpg'],
+    images: ['/images/download-4-c19f9f9b.webp'],
     description: 'Sleek glossy-strap square-toe flat thong sandals with cushioned heel pad. Vibrant and ultra-versatile for errands, brunch, and resort getaways.',
     details: [
       'Slim glossy finish thong straps',
@@ -597,7 +597,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Flat Sandals & Slides',
     price: 175,
     originalPrice: 220,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.43_AM__1__c8768c73.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-43-am-1-c8768.webp'],
     description: 'Elevated flat slip-on slides accented with sparkling crystal-trimmed borders and a signature metallic H hardware motif across the strap.',
     details: [
       'Crystal-studded strap borders with gold H emblem',
@@ -624,7 +624,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Kitten & Party Heels',
     price: 280,
     originalPrice: 340,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.43_AM__2__1118115b.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-43-am-2-11181.webp'],
     description: 'Dazzling crystal-encrusted pointed-toe slingback heels crowned with a sculptural 3D rhinestone rosette. Crafted for weddings, parties, and evening glamour.',
     details: [
       'All-over micro-rhinestone mesh upper',
@@ -652,7 +652,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Flat Sandals & Slides',
     price: 165,
     originalPrice: 200,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.43_AM__3__46a7defb.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-43-am-3-46a7d.webp'],
     description: 'Statement wide-band flat slides embellished with shimmering crystal studs and a polished gold medallion emblem along a crystal-piped sole.',
     details: [
       'All-over faceted crystal stud upper',
@@ -680,7 +680,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Kitten & Party Heels',
     price: 300,
     originalPrice: 360,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.44_AM_37cd218c.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-44-am-37cd218.webp'],
     description: 'Glamorous pointed-toe party mules adorned with intricate openwork crystal lattice and an oversized sparkling bow detail atop a sculpted kitten heel.',
     details: [
       'Sparkling crystal-embellished double bow accent',
@@ -709,7 +709,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bag & Shoe Sets',
     price: 280,
     originalPrice: 340,
-    images: ['/assets/aistudio/download__14__028554c1.jpg'],
+    images: ['/images/download-14-028554c1.webp'],
     description: 'Coordinated crisp white diamond-quilted flap crossbody bag with gold chain strap paired with matching square-toe ankle-strap block heel sandals.',
     details: [
       'Diamond-quilted faux-leather flap bag with gold turnlock',
@@ -735,7 +735,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bag & Shoe Sets',
     price: 290,
     originalPrice: 350,
-    images: ['/assets/aistudio/download__13__7d462d2b.jpg'],
+    images: ['/images/download-13-7d462d2b.webp'],
     description: 'Lustrous champagne-gold quilted chain flap handbag paired with coordinating metallic square-toe ankle-strap block heels for weddings and formal occasions.',
     details: [
       'Satin-sheen champagne diamond-quilted handbag',
@@ -761,7 +761,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bag & Shoe Sets',
     price: 285,
     originalPrice: 340,
-    images: ['/assets/aistudio/download__12__54ffef18.jpg'],
+    images: ['/images/download-12-54ffef18.webp'],
     description: 'Timeless noir black quilted chain flap bag complemented by matching minimalist black square-toe block heel sandals with gold buckle accents.',
     details: [
       'Matte-finish quilted crossbody bag with gold turnlock',
@@ -787,7 +787,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bag & Shoe Sets',
     price: 285,
     originalPrice: 340,
-    images: ['/assets/aistudio/download__11__5cbbe69a.jpg'],
+    images: ['/images/download-11-5cbbe69a.webp'],
     description: 'Bold crimson red quilted flap handbag with gold hardware paired with matching red square-toe ankle-strap block heel sandals.',
     details: [
       'Vibrant crimson diamond-quilted handbag',
@@ -813,7 +813,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bag & Shoe Sets',
     price: 300,
     originalPrice: 360,
-    images: ['/assets/aistudio/download__10__3dccc923.jpg'],
+    images: ['/images/download-10-3dccc923.webp'],
     description: 'Soft blush-pink suede-finish shoulder bag featuring a square gold turnlock clasp paired with modern clear-strap suede block heel mules.',
     details: [
       'Velvety blush-pink bag with square gold turnlock',
@@ -839,7 +839,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bag & Shoe Sets',
     price: 295,
     originalPrice: 350,
-    images: ['/assets/aistudio/Ensemble_chaussures_et_sac_54e142a5.jpg'],
+    images: ['/images/ensemble-chaussures-et-sac-54e142a5.webp'],
     description: 'Rich royal blue faux-suede flap handbag with gold turnlock and chain strap, matched with royal blue suede ankle-strap block heel sandals.',
     details: [
       'Plush royal blue suede-texture handbag',
@@ -865,7 +865,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Totes & Everyday Bags',
     price: 210,
     originalPrice: 260,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.44_AM__1__eb7168f3.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-44-am-1-eb716.webp'],
     description: 'Spacious espresso-brown floral monogram structured tote bag trimmed with tan leather-look handles, side cinch ties, and a matching zippered clutch pouch.',
     details: [
       'Spacious zippered main compartment for work or travel',
@@ -891,7 +891,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Crossbody & Mini Bags',
     price: 135,
     originalPrice: 170,
-    images: ['/assets/aistudio/WhatsApp_Image_2026-11-19_at_12.16.44_AM__2__310a605c.jpeg'],
+    images: ['/images/whatsapp-image-2026-11-19-at-12-16-44-am-2-310a6.webp'],
     description: 'Compact diamond-quilted mini crossbody handbag featuring a gleaming gold chain strap and jeweled oval turnlock closure. Sized to carry daily essentials in style.',
     details: [
       'Compact dimensions: 19cm × 15cm × 8cm',
@@ -922,7 +922,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Skirt & Dress Suits',
     price: 210,
     originalPrice: 260,
-    images: ['/assets/aistudio/623efdac6dfe73787f13a3ad1acb9e2b_6e5fa52f.jpg'],
+    images: ['/images/623efdac6dfe73787f13a3ad1acb9e2b-6e5fa52f.webp'],
     description: 'Chic three-piece look showcasing a statement black blazer with bold white brushstroke motifs paired over a fitted black crop top and mini skirt.',
     details: [
       'Tailored notch-lapel blazer with ruched sleeves',
@@ -948,7 +948,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Skirt & Dress Suits',
     price: 185,
     originalPrice: 230,
-    images: ['/assets/aistudio/54e004bf83eecd93222c21df8bad8a59_74caa554.jpg'],
+    images: ['/images/54e004bf83eecd93222c21df8bad8a59-74caa554.webp'],
     description: 'Polished collarless single-button blazer in a crisp black-and-white windowpane grid paired with a tailored crimson red sleeveless sheath dress.',
     details: [
       'Windowpane-grid blazer with 3/4 sleeves and front button closure',
@@ -974,7 +974,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Executive Pant Suits',
     price: 295,
     originalPrice: 350,
-    images: ['/assets/aistudio/7bb2b4cbf5fbefe9a94e1d256da6ef27_64b71621.jpg'],
+    images: ['/images/7bb2b4cbf5fbefe9a94e1d256da6ef27-64b71621.webp'],
     description: 'Sleek emerald green collarless longline blazer fastened with twin metallic buttons, paired with coordinating straight-leg tailored trousers.',
     details: [
       'Sculpted longline blazer with twin statement buttons',
@@ -1000,7 +1000,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Executive Pant Suits',
     price: 300,
     originalPrice: 360,
-    images: ['/assets/aistudio/download__29__1fb67133.jpg'],
+    images: ['/images/download-29-1fb67133.webp'],
     description: 'Refined deep-V tailored blazer accented with a sparkling crystal brooch button and coordinating polka-dot neck scarf, paired with high-waist wide trousers.',
     details: [
       'Crystal-encrusted single centerpiece button clasp',
@@ -1027,7 +1027,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Skirt & Dress Suits',
     price: 240,
     originalPrice: 290,
-    images: ['/assets/aistudio/8529c4a83d5dbf5c49079bfa347de32c_983ca467.jpg'],
+    images: ['/images/8529c4a83d5dbf5c49079bfa347de32c-983ca467.webp'],
     description: 'Regal three-piece royal purple skirt suit featuring a notched sleeveless waistcoat with gold brooch, matching pencil skirt, and white ruffle-front blouse.',
     details: [
       'Includes tailored purple vest, pencil skirt & ruffle-bib white blouse',
@@ -1053,7 +1053,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Executive Pant Suits',
     price: 265,
     originalPrice: 320,
-    images: ['/assets/aistudio/download__24__a6c65ea2.jpg'],
+    images: ['/images/download-24-a6c65ea2.webp'],
     description: 'Crisp double-breasted executive blazer with wide peak lapels and flap pockets paired with slim tailored trousers for sharp boardroom and formal styling.',
     details: [
       'Double-breasted front with structured shoulders',
@@ -1081,7 +1081,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Watches',
     price: 195,
     originalPrice: 240,
-    images: ['/assets/aistudio/download__28__d6799250.jpg'],
+    images: ['/images/download-28-d6799250.webp'],
     description: 'Refined analog quartz dress watches crafted with Roman numeral dials, crystal-studded bezels, and polished mesh or linked bracelet straps.',
     details: [
       'Precision quartz analog movement',
@@ -1111,7 +1111,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Necklaces',
     price: 120,
     originalPrice: 150,
-    images: ['/assets/aistudio/download__27__ae119742.jpg'],
+    images: ['/images/download-27-ae119742.webp'],
     description: 'Delicate gold-tone multi-strand layered necklaces accented with faux pearls, butterfly medallions, open stars, and sleek geometric bar pendants.',
     details: [
       'Lightweight tarnish-resistant gold plating',
@@ -1137,7 +1137,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Earrings',
     price: 95,
     originalPrice: 125,
-    images: ['/assets/aistudio/Anniyo_African_Bamboo_Earrings_for_Women__Jewelry_Hawaiian_Guam_Nigeria_Congo_Ethiopian_Wedding_4b67fd55.jpg'],
+    images: ['/images/anniyo-african-bamboo-earrings-for-women-jewelry.webp'],
     description: 'Sculptural gold-plated statement hoops featuring ribbed bamboo, braided rope, hammered square, and crescent silhouettes for bold everyday or celebratory styling.',
     details: [
       'Lightweight hollow-core alloy with rich gold finish',
@@ -1163,7 +1163,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bracelets & Anklets',
     price: 110,
     originalPrice: 140,
-    images: ['/assets/aistudio/download__26__8d885a39.jpg'],
+    images: ['/images/download-26-8d885a39.webp'],
     description: 'Curated stackable bracelets and anklets blending herringbone chains, curb links, evil-eye and butterfly charms, and vibrant turquoise or rainbow seed beads.',
     details: [
       'Mix-and-match chain, charm & seed-bead designs',
@@ -1191,7 +1191,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Bracelets & Anklets',
     price: 80,
     originalPrice: 105,
-    images: ['/assets/aistudio/86fae2973c2ca8f099b5e4ce534fcf06_22a671dc.jpg'],
+    images: ['/images/86fae2973c2ca8f099b5e4ce534fcf06-22a671dc.webp'],
     description: 'Hand-strung glass and acrylic beaded stretch bracelets in luminous pastel and jewel hues finished with playful gold-tone and enamel charms.',
     details: [
       'Elasticated comfortable stretch cord fit',
@@ -1221,7 +1221,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     price: 120,
     originalPrice: 180,
     isStartingPrice: true,
-    images: ['/assets/aistudio/download__22__28bbce60.jpg'],
+    images: ['/images/download-22-28bbce60.webp'],
     description: 'Assortment of high-waist women’s denim jeans, distressed styles, flares, slim-fit cuts, and denim skirts in multiple washes and colours. Starting from GHC 120 depending on style.',
     details: [
       'Assorted styles: skinny, flared, distressed & denim skirts',
@@ -1253,7 +1253,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Polo & Casual Tops',
     price: 150,
     originalPrice: 190,
-    images: ['/assets/aistudio/5ba9f6904564e9e165ad515d33daed30_9989e103.jpg'],
+    images: ['/images/5ba9f6904564e9e165ad515d33daed30-9989e103.webp'],
     description: 'Textured vertical stripe knit polo shirt crafted with a sleek quarter-zip placket, structured contrast collar, and breathable short sleeves for smart-casual styling.',
     details: [
       'Fine ribbed-knit cotton blend with vertical stripe pattern',
@@ -1282,7 +1282,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Polo & Casual Tops',
     price: 135,
     originalPrice: 170,
-    images: ['/assets/aistudio/6c83604e8536d031e1649d9594f4dda5_b086f486.jpg'],
+    images: ['/images/6c83604e8536d031e1649d9594f4dda5-b086f486.webp'],
     description: 'Bold vertical color-block pique cotton polo shirts featuring crisp contrast collar trim and subtle chest embroidery for effortless everyday distinction.',
     details: [
       'Breathable textured cotton pique weave',
@@ -1312,7 +1312,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Polo & Casual Tops',
     price: 145,
     originalPrice: 185,
-    images: ['/assets/aistudio/cf8bdb4374cea86439d48a043efeebfc_344fda2a.jpg'],
+    images: ['/images/cf8bdb4374cea86439d48a043efeebfc-344fda2a.webp'],
     description: 'Classic wide-stripe horizontal polo shirts finished with a crisp navy knit collar, two-button placket, and embroidered chest crest.',
     details: [
       'Soft breathable waffle-pique cotton fabric',
@@ -1341,7 +1341,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Polo & Casual Tops',
     price: 180,
     originalPrice: 225,
-    images: ['/assets/aistudio/b2eeb04a079f5e6715db84d7f4f550a1_238348d9.jpg'],
+    images: ['/images/b2eeb04a079f5e6715db84d7f4f550a1-238348d9.webp'],
     description: 'Luxury all-over geometric monogram jacquard knit polo shirt detailed with striped ribbed collar tipping and polished gold-tone buttons.',
     details: [
       'Premium woven jacquard monogram knit',
@@ -1371,7 +1371,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shirts & Overshirts',
     price: 230,
     originalPrice: 280,
-    images: ['/assets/aistudio/06b835231e99ef382a166cb33c3074bc_f40b3c48.jpg'],
+    images: ['/images/06b835231e99ef382a166cb33c3074bc-f40b3c48.webp'],
     description: 'Substantial brushed flannel button-up overshirts featuring dual buttoned chest flap pockets and buttoned cuffs. Available in classic buffalo plaid and timeless solids.',
     details: [
       'Mid-weight brushed flannel twill for structured layering',
@@ -1399,7 +1399,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shirts & Overshirts',
     price: 175,
     originalPrice: 220,
-    images: ['/assets/aistudio/download__30__892baf60.jpg'],
+    images: ['/images/download-30-892baf60.webp'],
     description: 'Sharp vertical red-and-white striped tailored dress shirt elevated with crisp pure white contrast point collar and matching white cuffs.',
     details: [
       'Breathable smooth 100% cotton shirting',
@@ -1425,7 +1425,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shirts & Overshirts',
     price: 190,
     originalPrice: 240,
-    images: ['/assets/aistudio/f4db50e0b47e8305304cb22ef479df57_04651874.jpg'],
+    images: ['/images/f4db50e0b47e8305304cb22ef479df57-04651874.webp'],
     description: 'Refined formal long-sleeve dress shirts featuring an integrated metallic collar bar pin and double-button rounded cuffs for executive tailoring.',
     details: [
       'Includes matching metallic collar bar pin',
@@ -1456,7 +1456,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shirts & Overshirts',
     price: 165,
     originalPrice: 210,
-    images: ['/assets/aistudio/e11806ceced1731d0bb001873b2bf283_4fb4fe0a.jpg'],
+    images: ['/images/e11806ceced1731d0bb001873b2bf283-4fb4fe0a.webp'],
     description: 'Essential solid-tone long-sleeve dress shirts in a curated spectrum of office, gala, and smart-casual shades with clean spread collars.',
     details: [
       'Smooth breathable cotton-poplin weave',
@@ -1487,7 +1487,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Trousers & Denim',
     price: 260,
     originalPrice: 310,
-    images: ['/assets/aistudio/4d881104387b3460cf99e052d1c8e271_87a721e7.jpg'],
+    images: ['/images/4d881104387b3460cf99e052d1c8e271-87a721e7.webp'],
     description: 'Curated assortment of men’s slim-straight washed denim jeans across vintage indigo, acid-wash grey, slate, and deep charcoal finishes.',
     details: [
       'Durable stretch cotton denim with natural whisker fading',
@@ -1516,7 +1516,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Trousers & Denim',
     price: 245,
     originalPrice: 295,
-    images: ['/assets/aistudio/1e97ba4b94c3c799aa99d0128b9260c6_171e8633.jpg'],
+    images: ['/images/1e97ba4b94c3c799aa99d0128b9260c6-171e8633.webp'],
     description: 'Versatile slim-fit stretch cotton chinos and fine twill trousers in a crisp spectrum of smart-casual shades engineered for all-day tailored comfort.',
     details: [
       'Soft brushed stretch cotton-twill weave',
@@ -1547,7 +1547,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 165,
     originalPrice: 210,
-    images: ['/assets/aistudio/1bc468b75c4570786b9d15d3671f312e_86513a64.jpg'],
+    images: ['/images/1bc468b75c4570786b9d15d3671f312e-86513a64.webp'],
     description: 'Crisp white low-top lace-up court sneakers accented with deep navy and bold red side striping, cushioned inner lining, and grippy everyday rubber outsole.',
     details: [
       'Clean matte-white synthetic leather upper',
@@ -1573,7 +1573,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 180,
     originalPrice: 225,
-    images: ['/assets/aistudio/6c623319c3a469448c7900ddba697202_44c96065.jpg'],
+    images: ['/images/6c623319c3a469448c7900ddba697202-44c96065.webp'],
     description: 'Contemporary street-ready lace-up sneakers combining warm caramel tan canvas panels with navy suede-effect toe and heel overlays on a sculpted contrast sole.',
     details: [
       'Breathable woven upper with tonal suede-feel eyestay',
@@ -1599,7 +1599,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 175,
     originalPrice: 220,
-    images: ['/assets/aistudio/ba883244851817580f3156a2af262203_3ead791e.jpg'],
+    images: ['/images/ba883244851817580f3156a2af262203-3ead791e.webp'],
     description: 'Dynamic slate grey athletic-inspired sneakers featuring charcoal overlays, vibrant orange heel accents, and a thick shock-absorbing cushioned sole.',
     details: [
       'Multi-panel synthetic upper in cool slate & charcoal',
@@ -1625,7 +1625,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 295,
     originalPrice: 350,
-    images: ['/assets/aistudio/3c0b26274747ba6a2482992722cd28e4_f3deb616.jpg'],
+    images: ['/images/3c0b26274747ba6a2482992722cd28e4-f3deb616.webp'],
     description: 'Iconic wheat-gold nubuck 6-inch lace-up ankle boots constructed with a padded black leather collar, brass hex eyelets, and rugged heavy-duty lug sole.',
     details: [
       'Soft brushed wheat nubuck upper with quadruple stitching',
@@ -1651,7 +1651,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 285,
     originalPrice: 340,
-    images: ['/assets/aistudio/a6b0b724d99d2be306b1b787e9db1c4e_b35ab714.jpg'],
+    images: ['/images/a6b0b724d99d2be306b1b787e9db1c4e-b35ab714.webp'],
     description: 'Executive closed-lace wingtip Oxford dress shoes sculpted from hand-burnished cognac leather with classic medallion brogue perforations and stacked dress heel.',
     details: [
       'Hand-burnished cognac calf-finish upper',
@@ -1677,7 +1677,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 260,
     originalPrice: 315,
-    images: ['/assets/aistudio/5f937992735de9309c2ea8598f8f9108_f993772e.jpg'],
+    images: ['/images/5f937992735de9309c2ea8598f8f9108-f993772e.webp'],
     description: 'Bold statement slip-on loafers pairing a matte monogram-embossed vamp, polished silver horsebit hardware, and elevated chunky lug rubber sole.',
     details: [
       'High-shine black trim with textured monogram vamp',
@@ -1703,7 +1703,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Shoes & Footwear',
     price: 220,
     originalPrice: 270,
-    images: ['/assets/aistudio/0fde3b33304d562213bba3fe3270071e_69d648bd.jpg'],
+    images: ['/images/0fde3b33304d562213bba3fe3270071e-69d648bd.webp'],
     description: 'Relaxed smart-casual suede penny loafers with traditional moc-toe stitching, classic saddle strap, and fresh white rubber cup-sole.',
     details: [
       'Supple velvet-suede upper with hand-stitched apron toe',
@@ -1732,7 +1732,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Suits & Formalwear',
     price: 300,
     originalPrice: 360,
-    images: ['/assets/aistudio/27cb88eb4a4710ee71c2c8753f3eb310_920204b3.jpg'],
+    images: ['/images/27cb88eb4a4710ee71c2c8753f3eb310-920204b3.webp'],
     description: 'Immaculate peak-lapel double-breasted tailored two-piece men’s suits featuring sculpted slim silhouettes, welt chest pockets, and matching flat-front trousers.',
     details: [
       'Crisp peak lapel double-breasted jacket construction',
@@ -1763,7 +1763,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Suits & Formalwear',
     price: 290,
     originalPrice: 350,
-    images: ['/assets/aistudio/4b348e6a5b045a7c29598865e0a20fdd_ccc3c031.jpg'],
+    images: ['/images/4b348e6a5b045a7c29598865e0a20fdd-ccc3c031.webp'],
     description: 'Regal three-piece wedding & gala suit ensemble complete with blazer, structured waistcoat vest, tailored trousers, satin bowtie, and double-drape gold lapel chain.',
     details: [
       'Complete 3-piece tailoring: Blazer, Waistcoat Vest & Trousers',
@@ -1792,7 +1792,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Polo & Casual Tops',
     price: 120,
     originalPrice: 155,
-    images: ['/assets/aistudio/a20c229f55ce64bcfd1b2e955dc76bb1_af34c103.jpg'],
+    images: ['/images/a20c229f55ce64bcfd1b2e955dc76bb1-af34c103.webp'],
     description: 'Essential breathable 100% cotton pique knit short-sleeve polo shirts featuring contrast chest embroidery, classic ribbed collar, and two-button placket.',
     details: [
       'Breathable soft honeycomb cotton pique weave',
@@ -1823,7 +1823,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 135,
     originalPrice: 175,
-    images: ['/assets/aistudio/80a28033836a899f870dd3d25fd8247e_682ad2e4.jpg'],
+    images: ['/images/80a28033836a899f870dd3d25fd8247e-682ad2e4.webp'],
     description: 'Signature green-and-red striped webbing thong sandals crafted with a matte black embossed rubber footbed and sculpted antique-tone crest hardware.',
     details: [
       'Iconic green and red woven fabric toe-post straps',
@@ -1849,7 +1849,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 125,
     originalPrice: 160,
-    images: ['/assets/aistudio/aa3c1afa83ad2704606bc19c08811e68_09235ffb.jpg'],
+    images: ['/images/aa3c1afa83ad2704606bc19c08811e68-09235ffb.webp'],
     description: 'Molded black pool slides elevated with a rugged lugged outsole, pebbled ergonomic footbed, and glossy green-and-red striped wide instep strap.',
     details: [
       'Water-resistant molded construction with pebbled insole',
@@ -1875,7 +1875,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 160,
     originalPrice: 200,
-    images: ['/assets/aistudio/a8d5cfc59b2032181984e70b2818fbf6_9950d6fe.jpg'],
+    images: ['/images/a8d5cfc59b2032181984e70b2818fbf6-9950d6fe.webp'],
     description: 'Refined cross-strap men’s leather-grain slides in matte black, accented with polished gold-tone side emblem hardware and a stitched natural leather outsole.',
     details: [
       'Pebbled black cross-over instep straps',
@@ -1901,7 +1901,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 155,
     originalPrice: 195,
-    images: ['/assets/aistudio/0f8dfee209fbf2867e6a79db30fe6e11_8c925c39.jpg'],
+    images: ['/images/0f8dfee209fbf2867e6a79db30fe6e11-8c925c39.webp'],
     description: 'Rich espresso and chestnut checkered cross-strap slides resting on a padded dark chocolate footbed with clean tonal piped edges.',
     details: [
       'Classic brown checkered cross-strap upper',
@@ -1927,7 +1927,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 150,
     originalPrice: 190,
-    images: ['/assets/aistudio/6783c02269375a02026a4284431637a6_29b62eba.jpg'],
+    images: ['/images/6783c02269375a02026a4284431637a6-29b62eba.webp'],
     description: 'Hand-finished cross-strap sandals pairing braided cognac tan leather with smooth burnished dark brown straps over a two-tone cushioned footbed.',
     details: [
       'Intricately woven tan & smooth chestnut cross straps',
@@ -1953,7 +1953,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 175,
     originalPrice: 220,
-    images: ['/assets/aistudio/1d0d668bb1b0efd31010b7afa02f6974_7611ad5d.jpg'],
+    images: ['/images/1d0d668bb1b0efd31010b7afa02f6974-7611ad5d.webp'],
     description: 'Architectural minimalist black leather sandals designed with wide dual forefoot straps, adjustable gunmetal buckle, and supportive heel sling strap.',
     details: [
       'Smooth matte-black leather upper with clean cut edges',
@@ -1979,7 +1979,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 120,
     originalPrice: 155,
-    images: ['/assets/aistudio/4725e541a1af64d00d2b264fee39b96e_2c213982.jpg'],
+    images: ['/images/4725e541a1af64d00d2b264fee39b96e-2c213982.webp'],
     description: 'Timeless double-buckle slip-on sandals crafted with soft taupe straps, antique brass hardware, and an anatomically contoured natural cork footbed.',
     details: [
       'Dual adjustable taupe straps with antique brass buckles',
@@ -2005,7 +2005,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Sandals & Slides',
     price: 130,
     originalPrice: 165,
-    images: ['/assets/aistudio/070741f668c4aa59483ba11a9031cb6a_8f701343.jpg'],
+    images: ['/images/070741f668c4aa59483ba11a9031cb6a-8f701343.webp'],
     description: 'Ergonomic asymmetrical toe-loop leather-look sandals in deep espresso brown featuring a sweeping diagonal instep strap and contoured cork-latex footbed.',
     details: [
       'Secure dark brown toe-loop and adjustable side buckle strap',
@@ -2031,7 +2031,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Boots & Dress Shoes',
     price: 295,
     originalPrice: 350,
-    images: ['/assets/aistudio/9c8dc4ce40dae045997e44836a73047b_50a30245.jpg'],
+    images: ['/images/9c8dc4ce40dae045997e44836a73047b-50a30245.webp'],
     description: 'Sleek black leather Chelsea ankle boots combining elastic side gussets, polished silver collar buckle strap detail, and a rugged lugged dress sole.',
     details: [
       'Smooth polished black leather-finish upper',
@@ -2057,7 +2057,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: 'Boots & Dress Shoes',
     price: 250,
     originalPrice: 300,
-    images: ['/assets/aistudio/26d8a762047007b77172a7eb3913bfc7_c78eda13.jpg'],
+    images: ['/images/26d8a762047007b77172a7eb3913bfc7-c78eda13.webp'],
     description: 'Refined 4-eyelet open-lace Derby dress shoes cut from velvety jet-black suede and grounded by a stitched cognac-tan contrast storm welt and sleek heel.',
     details: [
       'Velvety matte black suede upper with clean panel stitching',
@@ -2084,7 +2084,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 135,
     originalPrice: 170,
-    images: ['/assets/aistudio/download__34__7e3ce835.jpg'],
+    images: ['/images/download-34-7e3ce835.webp'],
     description: 'Smart navy slip-on boat shoes for boys accented with warm camel-tan collar lining, laced side trim, convenient hook-and-loop velcro strap, and crisp white rubber sole.',
     details: [
       'Easy hook-and-loop strap closure for independent dressing',
@@ -2109,7 +2109,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 85,
     originalPrice: 110,
-    images: ['/assets/aistudio/download__33__1f73601e.jpg'],
+    images: ['/images/download-33-1f73601e.webp'],
     description: 'Soft tan suede-texture double-strap boys’ slides featuring adjustable hook-and-loop straps, deep contoured footbed, and lightweight shock-absorbing sole.',
     details: [
       'Velcro dual-strap upper for an adjustable comfy fit',
@@ -2134,7 +2134,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 95,
     originalPrice: 125,
-    images: ['/assets/aistudio/download__32__ec85a560.jpg'],
+    images: ['/images/download-32-ec85a560.webp'],
     description: 'Classic woven chestut-brown closed-strap fisherman sandals for boys complete with protective caged forefoot, ankle velcro strap, and flexible grippy sole.',
     details: [
       'Breathable interwoven brown leather-look cage straps',
@@ -2159,7 +2159,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 165,
     originalPrice: 205,
-    images: ['/assets/aistudio/chaussures_montantes_jeunes_semelle_____am_lior_e_en_-_Temu_France_9ee72c21.jpg'],
+    images: ['/images/chaussures-montantes-jeunes-semelle-am-lior-e-en.webp'],
     description: 'Rugged youth lace-up ankle boots finished in warm camel nubuck-effect material with ribbed knit comfort collar, metal eyelets, and deep-tread tonal lug outsole.',
     details: [
       'Ribbed knit ankle collar for snug chafe-free comfort',
@@ -2184,7 +2184,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 145,
     originalPrice: 185,
-    images: ['/assets/aistudio/Blue___White_Men_s_Shoes_6e45f1fe.jpg'],
+    images: ['/images/blue-white-men-s-shoes-6e45f1fe.webp'],
     description: 'Lightweight athletic court & running sneakers for boys featuring crisp white panels, royal blue laces and trim, top velcro lock strap, and sculpted chunky grip sole.',
     details: [
       'Secure lace-plus-velcro top strap combo fit',
@@ -2209,7 +2209,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Clothing",
     price: 150,
     originalPrice: 190,
-    images: ['/assets/aistudio/ce0165d489d03e2d23294711d172d087_3a6e5ab8.jpg'],
+    images: ['/images/ce0165d489d03e2d23294711d172d087-3a6e5ab8.webp'],
     description: 'Cozy fleece-lined pullover drawstring hoodies featuring double-layered hoods, ribbed cuffs, and spacious kangaroo front pockets in a spectrum of bold solid tones.',
     details: [
       'Soft brushed cotton-fleece interior for warmth',
@@ -2239,7 +2239,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Clothing",
     price: 200,
     originalPrice: 250,
-    images: ['/assets/aistudio/f71aab6ce6190f7fc7f53ec09f93f94e_4d5d70bd.jpg'],
+    images: ['/images/f71aab6ce6190f7fc7f53ec09f93f94e-4d5d70bd.webp'],
     description: 'Classic collared button-front boys’ denim trucker jackets crafted with twin buttoned chest flap pockets, sturdy metal hardware, and rolled sleeve cuffs.',
     details: [
       'Durable structured cotton denim twill',
@@ -2269,7 +2269,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Clothing",
     price: 110,
     originalPrice: 145,
-    images: ['/assets/aistudio/d403c035bb9ac5f682f1362dd5029256_9d821cd5.jpg'],
+    images: ['/images/d403c035bb9ac5f682f1362dd5029256-9d821cd5.webp'],
     description: 'Playful two-piece boys’ short-sleeve graphic tee and matching elasticated shorts sets featuring beloved superhero, racing, and adventure character prints.',
     details: [
       'Includes coordinating graphic t-shirt & matching pull-on shorts',
@@ -2298,7 +2298,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Clothing",
     price: 120,
     originalPrice: 155,
-    images: ['/assets/aistudio/b0a724b76132736c9c9f2d476cca3c1c_84dbd824.jpg'],
+    images: ['/images/b0a724b76132736c9c9f2d476cca3c1c-84dbd824.webp'],
     description: 'Versatile everyday boys’ 2-piece knit coordinates combining fun all-over animal prints, road-trip graphics, and layered sweatshirt-and-jogger sets.',
     details: [
       'Matching top & bottom boutique coordinated outfits',
@@ -2326,7 +2326,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Clothing",
     price: 130,
     originalPrice: 165,
-    images: ['/assets/aistudio/240e5c8effe2b242f766f62ebbdba4ff_b4323754.jpg'],
+    images: ['/images/240e5c8effe2b242f766f62ebbdba4ff-b4323754.webp'],
     description: 'Curated boys’ wardrobe staples featuring long-sleeve button-up overshirts, linen-blend mandarin-collar tops, plaid shirts, and lightweight zipped bomber jackets.',
     details: [
       'Crisp cotton, linen-blend & twill weaves',
@@ -2355,7 +2355,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 145,
     originalPrice: 185,
-    images: ['/assets/aistudio/download__35__fc2c275e.jpg'],
+    images: ['/images/download-35-fc2c275e.webp'],
     description: 'Glossy black patent-finish boys’ wingtip brogue dress shoes featuring decorative medallion perforations, 3-eyelet waxed lace-up closure, and stitched welt tan rubber sole.',
     details: [
       'High-shine black patent leather-effect upper with brogue detailing',
@@ -2380,7 +2380,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 140,
     originalPrice: 180,
-    images: ['/assets/aistudio/Look_at_this_Black_Dress_Shoe_on__zulily_today__709d5b5a.jpg'],
+    images: ['/images/look-at-this-black-dress-shoe-on-zulily-today-70.webp'],
     description: 'Classic formal boys’ derby dress shoes crafted in gleaming black patent leather with subtle scalloped quarter trim, padded ankle collar, and sleek black dress sole.',
     details: [
       'Mirror-shine black patent formal upper',
@@ -2405,7 +2405,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 185,
     originalPrice: 230,
-    images: ['/assets/aistudio/Botas_suaves_para_beb___botas_casuales_para_ni_os__oto_o_e_invierno__botas_para_ni_os_y_ni_as__botas__zapatos_de_beb__y_ni_os_peque_osHe_descubierto_los_art_culos_m_s_incre_bles_en_SHEIN_com___ve_y_echa_un__dff30fa3.jpg'],
+    images: ['/images/botas-suaves-para-beb-botas-casuales-para-ni-os-.webp'],
     description: 'Versatile matte-black kids’ combat ankle boots designed with both traditional front laces and a convenient inner side zipper, finished with a rugged lugged outsole.',
     details: [
       'Soft matte-black upper with tonal stitching & rear pull tab',
@@ -2430,7 +2430,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Boys' Shoes",
     price: 160,
     originalPrice: 200,
-    images: ['/assets/aistudio/Girls__Waterproof_Lightweight_Flat_Loafers__Princess_British_Style_Casual_Shoes__Suitable_For_All_Seasons_497f5a46.jpg'],
+    images: ['/images/girls-waterproof-lightweight-flat-loafers-prince.webp'],
     description: 'Statement two-tone slip-on loafers pairing glossy black trim with a crisp white stitched apron vamp, polished gold chain-link strap accent, and lugged comfort sole.',
     details: [
       'High-shine black & crisp white color-block finish',
@@ -2457,7 +2457,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 165,
     originalPrice: 210,
-    images: ['/assets/aistudio/d40e17d2e29863c42f5d71943753e13d_263e5a71.jpg'],
+    images: ['/images/d40e17d2e29863c42f5d71943753e13d-263e5a71.webp'],
     description: 'Charming girls’ floral puff-sleeve organza dresses, tiered pastel floral frocks, heart-embroidered tulle skirts, and coordinated everyday tops.',
     details: [
       'Delicate floral embroidery & layered tulle skirt silhouettes',
@@ -2485,7 +2485,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 180,
     originalPrice: 225,
-    images: ['/assets/aistudio/ff7ca8caa097aea74c401388a9efff33_8c035a73.jpg'],
+    images: ['/images/ff7ca8caa097aea74c401388a9efff33-8c035a73.webp'],
     description: 'Whimsical girls’ character bodice party dresses finished with voluminous multi-layered ruffled tulle skirts and flutter sleeves for joyful celebrations.',
     details: [
       'Soft jersey character bodice paired with fluffy tiered tulle skirt',
@@ -2515,7 +2515,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 120,
     originalPrice: 155,
-    images: ['/assets/aistudio/1d90a86cc930db9a0f6d3eda8e82c18c_b577aeb4.jpg'],
+    images: ['/images/1d90a86cc930db9a0f6d3eda8e82c18c-b577aeb4.webp'],
     description: 'Adorable girls’ footwear assortment featuring bow-accented Mary Janes, metallic velcro trainers, floral canvas slip-ons, and matching soft cotton socks.',
     details: [
       'Lightweight cushioned insoles designed for growing feet',
@@ -2543,7 +2543,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 145,
     originalPrice: 185,
-    images: ['/assets/aistudio/0bc672a533043bb04a423b7c90934461_00473e50.jpg'],
+    images: ['/images/0bc672a533043bb04a423b7c90934461-00473e50.webp'],
     description: 'Trendy girls’ wide-leg cotton denim jeans adorned with delicate rosebud floral embroidery or playful pink heart prints alongside easy pull-on everyday washes.',
     details: [
       'Soft breathable washed cotton denim with relaxed wide-leg cut',
@@ -2571,7 +2571,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 130,
     originalPrice: 165,
-    images: ['/assets/aistudio/7006690e89711dd3097c77faacca594d_b30a3553.jpg'],
+    images: ['/images/7006690e89711dd3097c77faacca594d-b30a3553.webp'],
     description: 'Effortless weekend pairing showcasing a light-wash A-line denim skirt with metallic front buttons and frayed raw hem matched with a striped character graphic tee.',
     details: [
       'Button-front light indigo denim skirt with stretch-back waistband',
@@ -2596,7 +2596,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 135,
     originalPrice: 175,
-    images: ['/assets/aistudio/90aac27fc40d349bfbb63a290dd71fcc_5a14cfa6.jpg'],
+    images: ['/images/90aac27fc40d349bfbb63a290dd71fcc-5a14cfa6.webp'],
     description: 'Sweetheart-themed coordinated girls’ two-piece outfits featuring foil heart "LOVED" tulle-skirt sets, quilted blush heart lounge sets, and ruffled peplum coordinates.',
     details: [
       'Coordinated top & bottom sets in soft cotton and tulle accents',
@@ -2623,7 +2623,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 155,
     originalPrice: 195,
-    images: ['/assets/aistudio/e5724dda6edd66938f6b4c0822e2d1e1_62d339c5.jpg'],
+    images: ['/images/e5724dda6edd66938f6b4c0822e2d1e1-62d339c5.webp'],
     description: 'Sweet two-piece girls’ pinafore outfit combining a cheerful bubblegum-pink short-sleeve cotton tee beneath a buttoned light-wash character-print denim overall dress.',
     details: [
       'Two-piece matched set: soft pink jersey tee & denim overall dress',
@@ -2648,7 +2648,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 160,
     originalPrice: 200,
-    images: ['/assets/aistudio/b6fb99905ad51286895b666e33229604_08beffed.jpg'],
+    images: ['/images/b6fb99905ad51286895b666e33229604-08beffed.webp'],
     description: 'Adorable two-piece character overall dress set pairing a cream all-over print long-sleeve top with a medium-wash denim pinafore finished with plush ears and a red velvet bow.',
     details: [
       'Includes long-sleeve printed top & pocketed denim overall dress',
@@ -2673,7 +2673,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 95,
     originalPrice: 125,
-    images: ['/assets/aistudio/9fc240931169d1bc4e3d5c8fb1821532_ef498e9a.jpg'],
+    images: ['/images/9fc240931169d1bc4e3d5c8fb1821532-ef498e9a.webp'],
     description: 'Vibrant short-sleeve kids’ graphic tees crafted in soft breathable cotton featuring flip-sequin badges and bold colourful cartoon and superhero prints.',
     details: [
       '100% soft combed cotton crew-neck jersey tees',
@@ -2702,7 +2702,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Clothing",
     price: 80,
     originalPrice: 105,
-    images: ['/assets/aistudio/8c1cb91659e426ad9fb0d183b73120d3_59a82d56.jpg'],
+    images: ['/images/8c1cb91659e426ad9fb0d183b73120d3-59a82d56.webp'],
     description: 'Playful pastel princess and character graphic cotton t-shirts styled effortlessly alongside matching soft pink denim shorts and cream-and-pink everyday sneakers.',
     details: [
       'Lightweight breathable jersey cotton t-shirts with crisp artwork',
@@ -2729,7 +2729,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 155,
     originalPrice: 195,
-    images: ['/assets/aistudio/c6b388c356fb3db8bedc65ecf5bf12a1_f4e276d7.jpg'],
+    images: ['/images/c6b388c356fb3db8bedc65ecf5bf12a1-f4e276d7.webp'],
     description: 'Trendy blush-pink girls’ chunky platform wedge sneakers crafted with breathable mesh panels, reflective grey accent trim, front lace-up fit, and sculpted cushion sole.',
     details: [
       'Breathable mesh & smooth blush-pink synthetic panels',
@@ -2754,7 +2754,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 95,
     originalPrice: 125,
-    images: ['/assets/aistudio/a05c7be1f3947ec3af69c81f99b09b92_cd1d2cd5.jpg'],
+    images: ['/images/a05c7be1f3947ec3af69c81f99b09b92-cd1d2cd5.webp'],
     description: 'Sweet high-shine patent-leather toddler & girls’ Mary Jane ballet flats finished with a gold-tone buckle strap, cushioned footbed, and charming gold crown pin accent.',
     details: [
       'Wipe-clean glossy patent upper with soft cushioned lining',
@@ -2782,7 +2782,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 120,
     originalPrice: 155,
-    images: ['/assets/aistudio/fb484a74cb9db3cb79a9f20fa0e685c3_b24a8e67.jpg'],
+    images: ['/images/fb484a74cb9db3cb79a9f20fa0e685c3-b24a8e67.webp'],
     description: 'Glamorous pastel lilac girls’ occasion sandals sparkling with rhinestone-encrusted straps, a soft contoured footbed, and a delicate tulle flower jeweled brooch at the ankle.',
     details: [
       'Shimmering crystal-embellished crossover & ankle straps',
@@ -2807,7 +2807,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 135,
     originalPrice: 175,
-    images: ['/assets/aistudio/f3e252bef15852ed3a0e18ec2d96127f_54645bb3.jpg'],
+    images: ['/images/f3e252bef15852ed3a0e18ec2d96127f-54645bb3.webp'],
     description: 'Adorable pastel pink girls’ low-top sneakers featuring cute bunny and carrot illustrations, cozy faux-fur plush collar lining, front laces, and top hook-and-loop strap.',
     details: [
       'Playful bunny & carrot print along smooth pastel pink upper',
@@ -2832,7 +2832,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 190,
     originalPrice: 235,
-    images: ['/assets/aistudio/1d7103f64b66287c0ee5712ded0071b1_5155971b.jpg'],
+    images: ['/images/1d7103f64b66287c0ee5712ded0071b1-5155971b.webp'],
     description: 'Statement pastel pink girls’ combat ankle boots decorated with hot-pink heart patches, crystal-trim side zipper with dangling star charm, inner zip closure, and rugged lug sole.',
     details: [
       'Contrast magenta heart patches & shimmering side star zipper',
@@ -2857,7 +2857,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     categoryLabel: "Girls' Shoes",
     price: 115,
     originalPrice: 150,
-    images: ['/assets/aistudio/edb832164501db2f1693d4921bcc74ad_b0adc5b2.jpg'],
+    images: ['/images/edb832164501db2f1693d4921bcc74ad-b0adc5b2.webp'],
     description: 'Classic high-shine black patent girls’ formal Mary Jane shoes accented with an oversized structured bow at the toe, cushioned tan inner sole, and easy velcro ankle strap.',
     details: [
       'Mirror-gloss black patent upper with neat structured bow',

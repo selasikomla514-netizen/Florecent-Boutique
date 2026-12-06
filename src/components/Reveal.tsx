@@ -17,9 +17,9 @@ export const Reveal: React.FC<RevealProps> = ({
   children,
   className = '',
   delay = 0,
-  duration = 0.7,
-  yOffset = 22,
-  amount = 0.16,
+  duration = 0.28,
+  yOffset = 14,
+  amount = 0.12,
   immediate = false,
 }) => {
   const prefersReduced = useReducedMotion();
@@ -33,7 +33,7 @@ export const Reveal: React.FC<RevealProps> = ({
       <motion.div
         initial={{ opacity: 0, y: yOffset }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration, delay, ease: PREMIUM_EASE }}
+        transition={{ duration: Math.min(duration, 0.35), delay, ease: PREMIUM_EASE }}
         className={className}
       >
         {children}
@@ -46,7 +46,7 @@ export const Reveal: React.FC<RevealProps> = ({
       initial={{ opacity: 0, y: yOffset }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount }}
-      transition={{ duration, delay, ease: PREMIUM_EASE }}
+      transition={{ duration: Math.min(duration, 0.35), delay, ease: PREMIUM_EASE }}
       className={className}
     >
       {children}
@@ -65,8 +65,8 @@ interface ImageRevealProps {
 export const ImageReveal: React.FC<ImageRevealProps> = ({
   children,
   className = '',
-  delay = 0.08,
-  duration = 0.85,
+  delay = 0.04,
+  duration = 0.32,
   immediate = false,
 }) => {
   const prefersReduced = useReducedMotion();
@@ -78,9 +78,9 @@ export const ImageReveal: React.FC<ImageRevealProps> = ({
   if (immediate) {
     return (
       <motion.div
-        initial={{ opacity: 0, scale: 1.035 }}
+        initial={{ opacity: 0, scale: 1.03 }}
         animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration, delay, ease: PREMIUM_EASE }}
+        transition={{ duration: Math.min(duration, 0.35), delay, ease: PREMIUM_EASE }}
         className={className}
       >
         {children}
@@ -90,10 +90,10 @@ export const ImageReveal: React.FC<ImageRevealProps> = ({
 
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 1.035 }}
+      initial={{ opacity: 0, scale: 1.03 }}
       whileInView={{ opacity: 1, scale: 1 }}
-      viewport={{ once: true, amount: 0.16 }}
-      transition={{ duration, delay, ease: PREMIUM_EASE }}
+      viewport={{ once: true, amount: 0.12 }}
+      transition={{ duration: Math.min(duration, 0.35), delay, ease: PREMIUM_EASE }}
       className={className}
     >
       {children}
@@ -115,14 +115,14 @@ export const StaggerItem: React.FC<StaggerItemProps> = ({
   children,
   index,
   className = '',
-  staggerStep = 0.09,
-  maxStaggerIndex = 7,
-  yOffset = 20,
+  staggerStep = 0.035,
+  maxStaggerIndex = 5,
+  yOffset = 14,
   immediate = false,
 }) => {
   const prefersReduced = useReducedMotion();
   const cappedIndex = Math.min(index, maxStaggerIndex);
-  const delay = cappedIndex * staggerStep;
+  const delay = cappedIndex * Math.min(staggerStep, 0.05);
 
   if (prefersReduced) {
     return <div className={className}>{children}</div>;
@@ -133,7 +133,7 @@ export const StaggerItem: React.FC<StaggerItemProps> = ({
       <motion.div
         initial={{ opacity: 0, y: yOffset }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.65, delay, ease: PREMIUM_EASE }}
+        transition={{ duration: 0.28, delay, ease: PREMIUM_EASE }}
         className={className}
       >
         {children}
@@ -145,8 +145,8 @@ export const StaggerItem: React.FC<StaggerItemProps> = ({
     <motion.div
       initial={{ opacity: 0, y: yOffset }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.08 }}
-      transition={{ duration: 0.65, delay, ease: PREMIUM_EASE }}
+      viewport={{ once: true, amount: 0.06 }}
+      transition={{ duration: 0.28, delay, ease: PREMIUM_EASE }}
       className={className}
     >
       {children}

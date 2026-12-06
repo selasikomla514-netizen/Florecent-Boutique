@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { X, Plus, Edit2, Trash2, Save, RotateCcw, Mail, Users, Settings, Tag, ShieldCheck } from 'lucide-react';
 import { BoutiqueSettings, CustomerEnquiry, Department, NewsletterSubscriber, Product } from '../types';
 import { formatGHS } from '../utils/whatsapp';
+import { getImageDimensions } from '../data/imageDimensions';
 
 interface AdminModalProps {
   isOpen: boolean;
@@ -82,7 +83,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     setFormCategoryLabel("Women's Dresses");
     setFormPrice(450);
     setFormOriginalPrice(undefined);
-    setFormImages('/src/assets/images/dept_women_collection_1794388902457.jpg');
+    setFormImages('/images/dept-women-collection.webp');
     setFormDescription('Stylish boutique item crafted with high-grade fabric.');
     setFormSizes('S, M, L, XL');
     setFormColors('Black:#111111, Orange:#FF7900');
@@ -109,7 +110,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
         categoryLabel: formCategoryLabel,
         price: Number(formPrice),
         originalPrice: formOriginalPrice ? Number(formOriginalPrice) : undefined,
-        images: parsedImages.length > 0 ? parsedImages : ['/src/assets/images/dept_women_collection_1794388902457.jpg'],
+        images: parsedImages.length > 0 ? parsedImages : ['/images/dept-women-collection.webp'],
         description: formDescription,
         details: ['High-quality boutique wear', 'Available for nationwide delivery in Ghana'],
         sizes: parsedSizes.length > 0 ? parsedSizes : ['Standard'],
@@ -266,10 +267,20 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-stone-200">
-                        {products.map((p) => (
+                        {products.map((p) => {
+                          const { width, height } = getImageDimensions(p.images[0]);
+                          return (
                           <tr key={p.id} className="hover:bg-[#F5F5F5]">
                             <td className="py-2 px-3">
-                              <img src={p.images[0]} alt={p.name} className="w-8 h-10 object-cover rounded-xs" />
+                              <img
+                                src={p.images[0]}
+                                alt={p.name}
+                                width={width}
+                                height={height}
+                                loading="lazy"
+                                decoding="async"
+                                className="w-8 h-10 object-cover rounded-xs"
+                              />
                             </td>
                             <td className="py-2 px-3 font-medium text-[#111111] max-w-xs truncate">
                               {p.name}
@@ -295,7 +306,8 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                               </button>
                             </td>
                           </tr>
-                        ))}
+                          );
+                        })}
                       </tbody>
                     </table>
                   </div>

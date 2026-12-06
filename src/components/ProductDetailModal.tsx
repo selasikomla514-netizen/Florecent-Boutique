@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { X, MessageCircle, ShoppingBag, Check, Truck, ShieldCheck } from 'lucide-react';
 import { Product } from '../types';
 import { formatGHS, generateSingleProductWhatsAppUrl } from '../utils/whatsapp';
+import { getImageDimensions } from '../data/imageDimensions';
 
 interface ProductDetailModalProps {
   product: Product | null;
@@ -44,6 +45,8 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
   if (!product) return null;
 
+  const mainDims = getImageDimensions(selectedImage);
+
   const handleAddToCart = () => {
     if (!selectedSize && product.sizes.length > 0) {
       setSizeError(true);
@@ -78,7 +81,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-3 right-3 z-20 p-1.5 text-stone-500 hover:text-black bg-[#F5F5F5] rounded-full transition-colors"
+          className="absolute top-3 right-3 z-20 p-1.5 text-stone-500 hover:text-black bg-[#F5F5F5] rounded-full transition-colors duration-200"
           aria-label="Close"
         >
           <X className="w-5 h-5" />
@@ -93,23 +96,37 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 <img
                   src={selectedImage}
                   alt={product.name}
+                  width={mainDims.width}
+                  height={mainDims.height}
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
 
               {product.images.length > 1 && (
                 <div className="flex gap-2 overflow-x-auto pb-1">
-                  {product.images.map((img, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setSelectedImage(img)}
-                      className={`w-14 h-16 rounded-xs border overflow-hidden shrink-0 ${
-                        selectedImage === img ? 'border-[#FF7900] ring-1 ring-[#FF7900]' : 'border-stone-200 opacity-70'
-                      }`}
-                    >
-                      <img src={img} alt={`${product.name} view ${idx + 1}`} className="w-full h-full object-cover" />
-                    </button>
-                  ))}
+                  {product.images.map((img, idx) => {
+                    const thumbDims = getImageDimensions(img);
+                    return (
+                      <button
+                        key={idx}
+                        onClick={() => setSelectedImage(img)}
+                        className={`w-14 h-16 rounded-xs border overflow-hidden shrink-0 ${
+                          selectedImage === img ? 'border-[#FF7900] ring-1 ring-[#FF7900]' : 'border-stone-200 opacity-70'
+                        }`}
+                      >
+                        <img
+                          src={img}
+                          alt={`${product.name} view ${idx + 1}`}
+                          width={thumbDims.width}
+                          height={thumbDims.height}
+                          loading="lazy"
+                          decoding="async"
+                          className="w-full h-full object-cover"
+                        />
+                      </button>
+                    );
+                  })}
                 </div>
               )}
             </div>
@@ -230,7 +247,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full bg-[#FF7900] hover:bg-[#E66D00] text-white font-semibold text-xs uppercase tracking-[0.12em] py-3 px-4 rounded-xs transition-all duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 active:scale-[0.98] flex items-center justify-center gap-2 shadow-xs"
+                    className="w-full bg-[#FF7900] hover:bg-[#E66D00] text-white font-semibold text-xs uppercase tracking-[0.12em] py-3 px-4 rounded-xs transition-[transform,background-color] duration-250 ease-out hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform flex items-center justify-center gap-2 shadow-xs"
                   >
                     <MessageCircle className="w-4 h-4 fill-current" />
                     <span>
@@ -241,7 +258,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                   <button
                     type="button"
                     onClick={handleAddToCart}
-                    className="w-full bg-[#111111] hover:bg-black text-white font-semibold text-xs uppercase tracking-[0.12em] py-3 px-4 rounded-xs transition-all duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 active:scale-[0.98] flex items-center justify-center gap-2"
+                    className="w-full bg-[#111111] hover:bg-black text-white font-semibold text-xs uppercase tracking-[0.12em] py-3 px-4 rounded-xs transition-[transform,background-color] duration-250 ease-out hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform flex items-center justify-center gap-2"
                   >
                     {addedSuccess ? (
                       <>
@@ -279,19 +296,30 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 More in this department
               </h3>
               <div className="grid grid-cols-3 gap-3">
-                {relatedProducts.map((rel) => (
+                {relatedProducts.map((rel) => {
+                  const relDims = getImageDimensions(rel.images[0]);
+                  return (
                   <div
                     key={rel.id}
                     onClick={() => onSelectProduct(rel)}
-                    className="flex items-center gap-2.5 p-2 bg-[#F5F5F5] rounded-xs cursor-pointer hover:border-[#FF7900] border border-transparent transition-colors"
+                    className="flex items-center gap-2.5 p-2 bg-[#F5F5F5] rounded-xs cursor-pointer hover:border-[#FF7900] border border-transparent transition-colors duration-200"
                   >
-                    <img src={rel.images[0]} alt={rel.name} className="w-10 h-12 object-cover rounded-xs" />
+                    <img
+                      src={rel.images[0]}
+                      alt={rel.name}
+                      width={relDims.width}
+                      height={relDims.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-10 h-12 object-cover rounded-xs"
+                    />
                     <div className="overflow-hidden">
                       <span className="text-xs font-semibold text-[#111111] truncate block">{rel.name}</span>
                       <span className="text-xs font-bold text-[#FF7900]">{formatGHS(rel.price)}</span>
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           )}

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { X, Trash2, MessageCircle, ShoppingBag } from 'lucide-react';
 import { CartItem } from '../types';
 import { formatGHS, generateCartWhatsAppUrl } from '../utils/whatsapp';
+import { getImageDimensions } from '../data/imageDimensions';
 
 interface CartDrawerProps {
   isOpen: boolean;
@@ -91,14 +92,21 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 </div>
 
                 <div className="space-y-3">
-                  {items.map((item) => (
+                  {items.map((item) => {
+                    const imgSrc = item.product.images[0];
+                    const { width, height } = getImageDimensions(imgSrc);
+                    return (
                     <div
                       key={item.id}
                       className="flex gap-3 p-3 bg-[#F5F5F5] rounded-xs border border-stone-200"
                     >
                       <img
-                        src={item.product.images[0]}
+                        src={imgSrc}
                         alt={item.product.name}
+                        width={width}
+                        height={height}
+                        loading="lazy"
+                        decoding="async"
                         className="w-14 h-18 object-cover rounded-xs bg-white shrink-0"
                       />
                       <div className="flex-1 flex flex-col justify-between">
@@ -143,7 +151,8 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                         </div>
                       </div>
                     </div>
-                  ))}
+                  );
+                  })}
                 </div>
 
                 {/* Delivery Note */}
@@ -175,7 +184,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 href={whatsappCheckoutUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full bg-[#FF7900] hover:bg-[#E66D00] text-white font-semibold text-xs uppercase tracking-[0.12em] py-3 px-4 rounded-xs transition-all duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 active:scale-[0.98] flex items-center justify-center gap-2"
+                className="w-full bg-[#FF7900] hover:bg-[#E66D00] text-white font-semibold text-xs uppercase tracking-[0.12em] py-3 px-4 rounded-xs transition-[transform,background-color] duration-250 ease-out hover:-translate-y-0.5 hover:scale-[1.02] active:-translate-y-0.5 active:scale-[1.02] will-change-transform flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4 fill-current" />
                 <span>CHECKOUT VIA WHATSAPP ({formatGHS(subtotal)})</span>
